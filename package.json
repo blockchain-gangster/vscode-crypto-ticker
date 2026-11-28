@@ -2,7 +2,7 @@
   "name": "cc-prices",
   "displayName": "CC Prices",
   "description": "A VSCode extension to display prices in the status bar.",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "publisher": "EzawaTami",
   "repository": {
     "type": "git",
